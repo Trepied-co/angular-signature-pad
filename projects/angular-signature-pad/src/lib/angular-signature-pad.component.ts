@@ -7,9 +7,10 @@ export interface NgSignaturePadOptions extends Options {
 }
 
 @Component({
-  template: '<canvas class="signature-pad-canvas"></canvas>',
-  selector: 'signature-pad',
-  styleUrls: ['./angular-signature-pad.component.scss'],
+    template: '<canvas class="signature-pad-canvas"></canvas>',
+    selector: 'signature-pad',
+    styleUrls: ['./angular-signature-pad.component.scss'],
+    standalone: false
 })
 export class SignaturePadComponent implements AfterContentInit, OnDestroy {
   @Input() public options: NgSignaturePadOptions;
